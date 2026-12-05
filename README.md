@@ -3,7 +3,7 @@ An AI-powered financial copilot for SMEs, combining predictive cash-flow forecas
 
 ## MoneyGuard frontend prototype
 
-Open `index.html` in a browser. Choose **Try the prototype**, then select **Nadia (owner)**, **Imran (accountant)** or **Guest (viewer)**. Demo sign-in needs no username or PIN. The interface works offline.
+Open `index.html` in a browser. Choose **Try the prototype**, then select **Nadia (owner)**, **Imran (accountant)** or **Guest (viewer)**. Demo sign-in needs no username or PIN. The interface works offline. Use **Exit demo** or your browser’s **Back** button to return to the account picker.
 
 The prototype uses the original MoneyGuard landing page, workspace layout, styling and controls. Each role can navigate its three fictional workspaces in English or Bangla. **All tools** opens the complete workspace menu.
 

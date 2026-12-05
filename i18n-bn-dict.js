@@ -3,6 +3,7 @@
 // dates and ledger names, which are passed through unchanged. Regenerate the missing list with
 // node scripts/bangla_coverage.mjs --out missing.json
 window.MONEYGUARD_BN = {
+ "Exit demo": "ডেমো থেকে বের হোন",
  "'s expected delay (the dashboard's likely path).": "-এর প্রত্যাশিত দেরি (ড্যাশবোর্ডের সম্ভাব্য পথ)।",
  "(a personal phone number)": "(ব্যক্তিগত ফোন নম্বর)",
  "(about {0} in {1}) versus {2} for the recommendation.": "({1}টির মধ্যে প্রায় {0}টি), আর সুপারিশে {2}।",

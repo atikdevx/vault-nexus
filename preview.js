@@ -163,7 +163,12 @@ function savedExample(key, {view = state.view, quiet = false} = {}) {
 }
 
 function signIn(id) {
-  if (!Object.prototype.hasOwnProperty.call(roles, id)) return;
+  if (!Object.hasOwn(roles, id)) return;
+  history.pushState({moneyGuardDemo: id}, "");
+  showWorkspace(id);
+}
+
+function showWorkspace(id) {
   const account = roles[id];
   state.demo = id;
   state.business = Object.keys(account.contexts)[0];
@@ -178,6 +183,14 @@ function signIn(id) {
 }
 
 function signOut() {
+  if (history.state?.moneyGuardDemo === state.demo) {
+    history.back();
+    return;
+  }
+  showLanding();
+}
+
+function showLanding() {
   state.demo = "";
   state.example = "";
   state.view = "home";
@@ -186,8 +199,19 @@ function signOut() {
   delete document.body.dataset.page;
   document.querySelector("#tw-tour")?.remove();
   find("#toast").hidden = true;
-  window.scrollTo(0, 0);
-  find(".land-brand").focus({preventScroll: true});
+  document.querySelectorAll("dialog[open]").forEach(dialog => dialog.close());
+  const picker = find("#demo");
+  picker.scrollIntoView({block: "start"});
+  picker.focus({preventScroll: true});
+}
+
+function restoreDemoFromHistory() {
+  const id = history.state?.moneyGuardDemo;
+  if (Object.hasOwn(roles, id)) {
+    if (state.demo !== id) showWorkspace(id);
+  } else if (state.demo) {
+    showLanding();
+  }
 }
 
 function openConfirmation(key) {
@@ -435,4 +459,6 @@ document.addEventListener("keydown", event => {
   }
 });
 
+window.addEventListener("popstate", restoreDemoFromHistory);
 syncLanguage();
+restoreDemoFromHistory();
