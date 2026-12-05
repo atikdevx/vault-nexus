@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0e1348">
+  <meta name="description" content="MoneyGuard: an AI cash-flow and fraud-safety copilot for Bangladeshi small businesses, in বাংলা and English (synthetic sandbox).">
+  <title>MoneyGuard: AI cash-flow and fraud copilot for Bangladeshi SMEs</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./helper.css">
+  <link rel="stylesheet" href="./preview.css">
+  <script src="./screens/catalog.js" defer></script>
+  <script src="./screens/nadia.js" defer></script>
+  <script src="./screens/imran.js" defer></script>
+  <script src="./screens/guest.js" defer></script>
+  <script src="./screens/bn-nadia.js" defer></script>
+  <script src="./screens/bn-imran.js" defer></script>
+  <script src="./screens/bn-guest.js" defer></script>
+  <script src="./screens/examples.js" defer></script>
+  <script src="./i18n-bn-dict.js" defer></script>
+  <script src="./i18n-bn.js" defer></script>
+  <script src="./quick-start.js" defer></script>
+  <script src="./helper.js" defer></script>
+  <script src="./currency-preview.js" defer></script>
+  <script src="./preview.js" defer></script>
+</head>
+<body>
+  <svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 15c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2"/><path d="M2 9c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2"/></symbol>
+    <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4 18a8 8 0 1 1 16 0"/><path d="m12 18 4-6"/></symbol>
+    <symbol id="i-rescue" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/><path d="m6.3 6.3 3.2 3.2m5 5 3.2 3.2m0-11.4-3.2 3.2m-5 5-3.2 3.2"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h10m4 0h2M4 17h4m4 0h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></symbol>
+    <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 9.5 12 4l9 5.5M4.5 10v8m5-8v8m5-8v8m5-8v8M3 20h18"/></symbol>
+    <symbol id="i-records" viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21z"/><path d="M4 5.5v15M8 7h8M8 11h8"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6z"/><path d="m8.5 11.5 2.5 2.5 4.5-4.5"/></symbol>
+    <symbol id="i-chain" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7 0l2-2a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-2 2a5 5 0 0 0 7 7l1-1"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 8v5M12 17h.01M10.3 3.9 2.4 18a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4m-5 5 5-5 5 5M4 17v4h16v-4"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14-5L4 8M4 4v4h4M4 13a8 8 0 0 0 14 5l2-2M20 20v-4h-4"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M4 12 20 4l-6 16-3-7z"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></symbol>
+    <symbol id="i-inbox" viewBox="0 0 24 24"><path d="M4 13 6.5 5h11L20 13v6H4z"/><path d="M4 13h5l1 2h4l1-2h5"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 2.3 6.2L21 12l-6.7 2.8L12 21l-2.3-6.2L3 12l6.7-2.8z"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-5.5h4V20"/></symbol>
+    <symbol id="i-radar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 18.4 5.6"/><circle cx="15.5" cy="9" r="1"/></symbol>
+  </svg>
+
+  <div id="login" class="landing">
+    <header class="land-top">
+      <a class="land-brand" href="#top" aria-label="MoneyGuard home"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-wave"></use></svg></span><span>MoneyGuard</span></a>
+      <nav class="land-nav" aria-label="Landing page">
+        <a href="#how">How it works</a><a href="#plans">Plans</a><a href="#join">Join your team</a><a href="#signin">Sign in</a>
+        <div class="lang-switch" role="group" aria-label="Language / ভাষা"><button type="button" class="lang-option" data-action="lang" data-lang="en" lang="en" aria-pressed="true">English</button><button type="button" class="lang-option" data-action="lang" data-lang="bn" lang="bn" aria-pressed="false">বাংলা</button></div>
+        <a class="button primary small" href="#signup">Start free</a>
+      </nav>
+    </header>
+    <main class="land-main" id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <h1 id="hero-title">Plan ahead for <span class="sticker">payroll.</span></h1>
+          <p class="hero-sub">See when your business might run short, find ways to cover the gap and check suspicious messages. Use MoneyGuard in English or বাংলা.</p>
+          <div class="hero-ctas">
+            <a class="button primary" href="#demo" data-demo-only="">Try the prototype</a>
+            <a class="button primary" href="#signup">Start free</a>
+            <a class="button light" href="#signin">Sign in</a>
+          </div>
+          <a class="hero-join" href="#join">Join your team</a>
+        </div>
+        <figure class="hero-art" aria-hidden="true"><img src="./img/hero.webp" alt="" width="980" height="720" decoding="async"></figure>
+      </section>
+
+      <section class="land-section demo-band" data-demo-only="" aria-labelledby="demo-title">
+        <section class="demo-card" id="demo" tabindex="-1">
+          <div class="demo-intro">
+            <h2 id="demo-title">Try the prototype</h2>
+            <p>Choose Nadia (owner), Imran (accountant), or Guest (viewer) to open the workspace preview.</p>
+            <p class="tag-note">Preliminary prototype with fictional records. Demo sign-in opens the workspace without a PIN.</p>
+          </div>
+          <div class="demo-pick">
+            <div id="demo-accounts" class="demo-accounts"><button type="button" class="demo-account" data-action="demo-login" data-id="nadia" aria-label="Sign in to the demo as Nadia Rahman, owner"><svg class="icon" aria-hidden="true"><use href="#i-user"></use></svg><span><strong>Nadia Rahman</strong><span class="pill teal">owner</span></span></button><button type="button" class="demo-account" data-action="demo-login" data-id="imran" aria-label="Sign in to the demo as Imran Hossain, accountant"><svg class="icon" aria-hidden="true"><use href="#i-user"></use></svg><span><strong>Imran Hossain</strong><span class="pill info">accountant</span></span></button><button type="button" class="demo-account" data-action="demo-login" data-id="guest" aria-label="Sign in to the demo as Guest reviewer, viewer"><svg class="icon" aria-hidden="true"><use href="#i-user"></use></svg><span><strong>Guest reviewer</strong><span class="pill ">viewer</span></span></button></div>
+            <div id="demo-error" class="form-error" role="alert"></div>
+          </div>
+        </section>
+      </section>
+
+      <section class="land-section" aria-labelledby="value-title">
+        <h2 id="value-title" class="section-title">What MoneyGuard does for you</h2>
+        <div class="value-grid">
+          <article class="value-card"><span class="value-icon"><svg class="icon" aria-hidden="true"><use href="#i-gauge"></use></svg></span><h3>GuardPay predicts lateness</h3><p>Learns each customer's real paying habits and shows how likely you are to fall short, weeks ahead.</p></article>
+          <article class="value-card"><span class="value-icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg></span><h3>Speaks বাংলা</h3><p>Ask “এই মাসে কি বেতন দিতে পারব?” and get the answer in Bangla, built from your own ledger numbers. English and Banglish work too.</p></article>
+          <article class="value-card"><span class="value-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></span><h3>You approve every action</h3><p>Signed, PIN-approved mandates, two people for big amounts, and automatic blocks on changed bank details.</p></article>
+          <article class="value-card"><span class="value-icon"><svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg></span><h3>Scam Shield</h3><p>Paste a bKash, Nagad or Rocket SMS. MoneyGuard spots fake cash-in messages, PIN/OTP requests and the “sent by mistake” trick, and explains why in English and বাংলা.</p></article>
+          <article class="value-card"><span class="value-icon"><svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg></span><h3>Private and works offline</h3><p>The AI runs on your own computer. Your ledger never leaves it unless you say so.</p></article>
+        </div>
+      </section>
+
+      <section class="land-section" id="how" tabindex="-1" aria-labelledby="how-title">
+        <h2 id="how-title" class="section-title">How it works</h2>
+        <ol class="how-steps">
+          <li><span class="step-no">1</span><div><h3>Connect</h3><p>Import a CSV or paste invoices and bank alerts into the Inbox.</p></div></li>
+          <li><span class="step-no">2</span><div><h3>See the gap</h3><p>Cash weather shows the day cash dips below your safety reserve, and why.</p></div></li>
+          <li><span class="step-no">3</span><div><h3>Approve the rescue</h3><p>The agent proposes supplier deferrals and early-payment offers. Nothing happens until you approve.</p></div></li>
+        </ol>
+      </section>
+
+      <section class="land-section" id="plans" tabindex="-1" aria-labelledby="plans-title">
+        <h2 id="plans-title" class="section-title">Plans</h2>
+        <p class="muted">Prices are illustrative. No card needed: this is a sandbox and nothing is ever charged.</p>
+        <div id="plan-cards" class="plan-grid section-gap"><article class="plan-card"><h3>Starter</h3>
+    <p class="plan-price"><strong>Free</strong></p>
+    <ul><li>3 team seats</li><li>1 business</li><li>Scam check, বাংলা assistant, cash forecast and money lessons</li></ul></article><article class="plan-card"><h3>Growth</h3>
+    <p class="plan-price"><strong>৳990</strong><span> / month, illustrative</span></p>
+    <ul><li>10 team seats</li><li>5 businesses</li><li>Everything in Starter, plus rescue plans, exports and a credit passport for lenders</li></ul></article></div>
+      </section>
+
+      <section class="land-section auth-grid" aria-label="Account screen previews">
+        <section class="card auth-card" id="signup" tabindex="-1" aria-labelledby="signup-title">
+          <h2 id="signup-title">Start free</h2>
+          <p class="small muted">Create your business workspace. You become its owner and can invite your team.</p>
+          <form id="signup-form" class="auth-form" novalidate="" autocomplete="off">
+            <div class="form-grid">
+              <label class="field wide-field">Business name<input disabled name="business_name" maxlength="120" required="" autocomplete="organization" value=""><span class="field-error" data-for="business_name"></span></label>
+              <label class="field">Currency<select disabled name="currency" id="signup-currency" required=""><option value="BDT" selected="">BDT · Bangladeshi taka</option><option value="USD">USD · US dollar</option><option value="EUR">EUR · Euro</option><option value="GBP">GBP · Pound sterling</option><option value="CHF">CHF · Swiss franc</option><option value="CNY">CNY · Chinese yuan</option><option value="HKD">HKD · Hong Kong dollar</option><option value="SGD">SGD · Singapore dollar</option><option value="MYR">MYR · Malaysian ringgit</option><option value="THB">THB · Thai baht</option><option value="PHP">PHP · Philippine peso</option><option value="IDR">IDR · Indonesian rupiah</option><option value="INR">INR · Indian rupee</option><option value="PKR">PKR · Pakistani rupee</option><option value="LKR">LKR · Sri Lankan rupee</option><option value="NPR">NPR · Nepalese rupee</option><option value="AED">AED · UAE dirham</option><option value="SAR">SAR · Saudi riyal</option><option value="QAR">QAR · Qatari riyal</option><option value="TRY">TRY · Turkish lira</option><option value="EGP">EGP · Egyptian pound</option><option value="KES">KES · Kenyan shilling</option><option value="NGN">NGN · Nigerian naira</option><option value="ZAR">ZAR · South African rand</option><option value="BRL">BRL · Brazilian real</option><option value="MXN">MXN · Mexican peso</option><option value="CAD">CAD · Canadian dollar</option><option value="AUD">AUD · Australian dollar</option><option value="NZD">NZD · New Zealand dollar</option></select><span class="field-error" data-for="currency"></span></label>
+              <label class="field">Country (optional)<input disabled name="country" maxlength="2" placeholder="e.g. BD" autocomplete="country" aria-describedby="country-hint" value=""><span id="country-hint" class="hint">Two-letter code</span><span class="field-error" data-for="country"></span></label>
+              <label class="field wide-field">Sector (optional)<input disabled name="sector" maxlength="80" placeholder="e.g. Garments, catering, printing" value=""><span class="field-error" data-for="sector"></span></label>
+              <label class="field">Cash in the bank today<input disabled name="opening_cash" inputmode="decimal" required="" placeholder="250000" value=""><span class="field-error" data-for="opening_cash"></span></label>
+              <label class="field">Safety reserve<input disabled name="reserve_floor" inputmode="decimal" required="" placeholder="50000" aria-describedby="reserve-hint" value=""><span id="reserve-hint" class="hint">Cash you never want to drop below</span><span class="field-error" data-for="reserve_floor"></span></label>
+              <label class="field wide-field">Your name<input disabled name="owner_name" maxlength="80" required="" autocomplete="name" value=""><span class="field-error" data-for="owner_name"></span></label>
+              <label class="field">Username<input disabled name="username" maxlength="32" required="" autocapitalize="none" spellcheck="false" aria-describedby="username-hint" value=""><span id="username-hint" class="hint">3–32: a–z, 0–9, . _ -</span><span class="field-error" data-for="username"></span></label>
+              <label class="field">PIN<input disabled name="pin" type="password" inputmode="numeric" maxlength="12" required="" autocomplete="new-password" aria-describedby="pin-rule"><span id="pin-rule" class="hint">6–12 digits, not 111111 or 123456</span><span class="field-error" data-for="pin"></span></label>
+            </div>
+            <fieldset class="plan-choice" id="signup-plans"><legend>Plan</legend><label class="plan-option"><input disabled type="radio" name="plan" value="starter" checked=""><strong>Starter</strong><span>Free · 3 seats</span></label><label class="plan-option"><input disabled type="radio" name="plan" value="growth"><strong>Growth</strong><span>৳990/mo (illustrative) · 10 seats</span></label></fieldset>
+            <div class="form-error" id="signup-error" role="alert"></div>
+            <button class="button primary wide" type="submit">Create my workspace</button>
+          </form>
+        </section>
+        <div class="auth-side">
+          <section class="card auth-card" id="signin" tabindex="-1" aria-labelledby="signin-title">
+            <h2 id="signin-title">Sign in</h2>
+            <form id="login-form" class="auth-form" novalidate="">
+              <label class="field">Username<input disabled id="login-user" name="username" required="" autocapitalize="none" spellcheck="false" autocomplete="username" value=""></label>
+              <label class="field">PIN<input disabled id="login-pin" name="pin" type="password" inputmode="numeric" maxlength="12" required="" autocomplete="current-password"></label>
+              <div id="login-error" class="form-error" role="alert"></div>
+              <button class="button primary wide" type="submit"><svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg>Sign in</button>
+            </form>
+          </section>
+          <section class="card auth-card" id="join" tabindex="-1" aria-labelledby="join-title">
+            <h2 id="join-title">Join your team</h2>
+            <p class="small muted">Got an invite code from your business owner? Create your account here.</p>
+            <form id="join-form" class="auth-form" novalidate="" autocomplete="off">
+              <label class="field">Invite code<input disabled name="code" required="" maxlength="40" autocapitalize="none" spellcheck="false" value=""><span class="field-error" data-for="code"></span></label>
+              <label class="field">Your name (optional)<input disabled name="name" maxlength="80" autocomplete="name" value=""><span class="field-error" data-for="name"></span></label>
+              <label class="field">Username<input disabled name="username" maxlength="32" required="" autocapitalize="none" spellcheck="false" value=""><span class="field-error" data-for="username"></span></label>
+              <label class="field">PIN<input disabled name="pin" type="password" inputmode="numeric" maxlength="12" required="" autocomplete="new-password"><span class="hint">6–12 digits, not 111111 or 123456</span><span class="field-error" data-for="pin"></span></label>
+              <div class="form-error" id="join-error" role="alert"></div>
+              <button class="button teal wide" type="submit">Join the business</button>
+            </form>
+          </section>
+        </div>
+      </section>
+    </main>
+    <footer class="land-foot"><span>MoneyGuard · MU CSE Fest 2026 AI Builders Hackathon · FinTech &amp; Financial Intelligence</span><span>Synthetic sandbox. Projections are estimates, not bank balances. No real money moves.</span></footer>
+  </div>
+
+<div id="shell" class="shell" hidden="">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="MoneyGuard home" data-preview-home=""><span class="brand-mark"><svg class="icon"><use href="#i-wave"></use></svg></span><span>MoneyGuard</span></a>
+      <label class="business-picker"><span>Business</span><select id="business-select" aria-label="Business"><option value="shapla-services" selected="" title="Ledger currency BDT">Shapla Services</option><option value="lotus-print" title="Ledger currency BDT">Lotus Print Studio</option><option value="harbourline-traders" title="Ledger currency BDT">Haorline Traders</option></select></label>
+      <nav aria-label="Main" id="main-nav">
+        <p class="nav-group-label">Every day</p>
+        <button class="nav-item active" data-view="home" aria-current="page"><svg class="icon"><use href="#i-home"></use></svg><span class="nav-text"><span>Home</span><span class="nav-sub" lang="bn">হোম</span></span></button>
+        <button class="nav-item" data-view="overview"><svg class="icon"><use href="#i-gauge"></use></svg><span class="nav-text"><span>Cash forecast</span><span class="nav-sub" lang="bn">নগদের পূর্বাভাস</span></span></button>
+        <button class="nav-item" data-view="rescue"><svg class="icon"><use href="#i-rescue"></use></svg><span class="nav-text"><span>Fix a cash gap</span><span class="nav-sub" lang="bn">টাকার ঘাটতি মেটান</span></span><span class="nav-badge" id="rescue-badge" hidden="">plan</span></button>
+        <button class="nav-item" data-view="assistant"><svg class="icon"><use href="#i-chat"></use></svg><span class="nav-text"><span>Ask MoneyGuard</span><span class="nav-sub" lang="bn">প্রশ্ন করুন</span></span></button>
+        <button class="nav-item" data-view="shield"><svg class="icon"><use href="#i-shield"></use></svg><span class="nav-text"><span>Scam check</span><span class="nav-sub" lang="bn">প্রতারণা যাচাই</span></span></button>
+        <button class="nav-item" data-view="inbox"><svg class="icon"><use href="#i-inbox"></use></svg><span class="nav-text"><span>Add from SMS</span><span class="nav-sub" lang="bn">এসএমএস থেকে হিসাব</span></span></button>
+        <button class="nav-item tools-link" data-view="tools"><svg class="icon" aria-hidden="true"><use href="#i-sliders"></use></svg><span>All tools</span></button>
+      </nav>
+      <div class="sidebar-foot">
+        <div class="agent-state " id="agent-state"><span class="dot"></span><span>Agent active · autonomy: propose</span></div>
+        <p class="sandbox-note">Synthetic sandbox · no real money moves</p>
+      </div>
+    </aside>
+    <main>
+      <header class="topbar">
+        <div class="title-block"><span id="eyebrow" class="workspace-name">Shapla Services</span><h1 id="page-title" tabindex="-1">Home</h1><p id="page-description"></p></div>
+        <div class="topbar-controls">
+          <div class="lang-switch" role="group" aria-label="Language / ভাষা"><button type="button" class="lang-option" data-action="lang" data-lang="en" lang="en" aria-pressed="true">English</button><button type="button" class="lang-option" data-action="lang" data-lang="bn" lang="bn" aria-pressed="false">বাংলা</button></div>
+          <details id="workspace-options" class="workspace-options">
+            <summary><svg class="icon" aria-hidden="true"><use href="#i-sliders"></use></svg><span>Options</span></summary>
+            <div class="workspace-options-panel">
+              <label class="control-field"><span id="label-currency">Display currency</span><select id="display-currency" aria-label="Display currency"><option value="" selected="">Business currency</option><option value="USD" title="US dollar">USD</option><option value="EUR" title="Euro">EUR</option><option value="GBP" title="Pound sterling">GBP</option><option value="CHF" title="Swiss franc">CHF</option><option value="CNY" title="Chinese yuan">CNY</option><option value="HKD" title="Hong Kong dollar">HKD</option><option value="SGD" title="Singapore dollar">SGD</option><option value="MYR" title="Malaysian ringgit">MYR</option><option value="THB" title="Thai baht">THB</option><option value="PHP" title="Philippine peso">PHP</option><option value="IDR" title="Indonesian rupiah">IDR</option><option value="INR" title="Indian rupee">INR</option><option value="BDT" title="Bangladeshi taka">BDT</option><option value="PKR" title="Pakistani rupee">PKR</option><option value="LKR" title="Sri Lankan rupee">LKR</option><option value="NPR" title="Nepalese rupee">NPR</option><option value="AED" title="UAE dirham">AED</option><option value="SAR" title="Saudi riyal">SAR</option><option value="QAR" title="Qatari riyal">QAR</option><option value="TRY" title="Turkish lira">TRY</option><option value="EGP" title="Egyptian pound">EGP</option><option value="KES" title="Kenyan shilling">KES</option><option value="NGN" title="Nigerian naira">NGN</option><option value="ZAR" title="South African rand">ZAR</option><option value="BRL" title="Brazilian real">BRL</option><option value="MXN" title="Mexican peso">MXN</option><option value="CAD" title="Canadian dollar">CAD</option><option value="AUD" title="Australian dollar">AUD</option><option value="NZD" title="New Zealand dollar">NZD</option></select></label>
+              <label class="control-field"><span id="label-plan">Plan up to</span><input id="target-date" type="date" aria-label="Target date" min="2026-10-01" max="2027-09-18" value="2026-10-31"></label>
+              <button class="button ghost" data-action="refresh"><svg class="icon" aria-hidden="true"><use href="#i-refresh"></use></svg>Refresh data</button>
+              <div id="workspace-help"></div>
+              <div class="workspace-account"><div><strong id="operator-name">Nadia Rahman</strong><span id="operator-role">owner</span></div>
+                <button class="button ghost small" data-action="logout">Sign out</button></div>
+            </div>
+          </details>
+        </div>
+      </header>
+      <div class="page-guidance"><p class="workspace-prototype">Preliminary prototype · saved examples</p>
+        <section id="quick-start" class="quick-start" aria-label="Quick start" hidden=""></section>
+      </div>
+      <div id="fx-note" class="error-banner fx-note" hidden="">You view and enter amounts in BDT. Converted values (≈) use illustrative fixed rates. Entries are converted to the BDT ledger; signed source documents retain their original units.</div>
+      <div id="app-error" class="error-banner" role="alert" hidden=""></div>
+      <div id="view" class="view" aria-live="polite"></div>
+      <footer class="footer"><span>MoneyGuard · AI cash-flow and fraud copilot for Bangladeshi small businesses</span><span>Synthetic sandbox. Projections are scheduled estimates, not bank balances. Financing is a mock comparison.</span></footer>
+    </main>
+    <nav class="tabbar" aria-label="Quick actions">
+      <button class="tab-item active" data-view="home" aria-current="page"><svg class="icon"><use href="#i-home"></use></svg><span>Home</span><span class="tab-sub" lang="bn">হোম</span></button>
+      <button class="tab-item" data-view="overview"><svg class="icon"><use href="#i-gauge"></use></svg><span>Forecast</span></button>
+      <button class="tab-item" data-view="assistant"><svg class="icon"><use href="#i-chat"></use></svg><span>Ask</span><span class="tab-sub" lang="bn">প্রশ্ন</span></button>
+      <button class="tab-item" data-view="shield"><svg class="icon"><use href="#i-shield"></use></svg><span>Scam check</span><span class="tab-sub" lang="bn">যাচাই</span></button>
+      <button class="tab-item" data-view="tools"><svg class="icon"><use href="#i-sliders"></use></svg><span>All tools</span></button>
+    </nav>
+  </div>
+
+<dialog id="approve-dialog" aria-labelledby="approve-title">
+    <form id="approve-form" method="dialog">
+      <h2 id="approve-title">Approve exactly this</h2>
+      <div id="approve-summary" class="approve-summary"></div>
+      <label id="approve-risk-label" class="small" hidden=""><input id="approve-risk-ack" type="checkbox"> <span>I understand this option exceeds the simulated risk target and accept the remaining risk shown above. This is not a guarantee that the reserve or payroll will be funded.</span></label>
+      <label id="confirm-amount-label" class="field" hidden=""><span>Type the total exposure to confirm you read it</span><input id="confirm-amount" inputmode="decimal" autocomplete="off" value=""></label>
+      <label class="field">Your PIN<input id="approve-pin" type="password" inputmode="numeric" maxlength="12" required="" autocomplete="off"></label>
+      <div id="approve-error" class="form-error" role="alert"></div>
+      <div class="dialog-actions"><button type="button" class="button ghost" data-close="approve-dialog">Cancel</button><button type="submit" class="button primary" id="approve-submit" disabled="">Approve</button></div>
+    </form>
+  </dialog>
+<dialog id="pin-dialog" aria-labelledby="pin-title">
+    <form id="pin-form" method="dialog">
+      <h2 id="pin-title">Confirm with your PIN</h2>
+      <p id="pin-text" class="muted"></p>
+      <label class="field" id="reason-label" hidden="">Reason (written to the audit trail)<input id="pin-reason" maxlength="200" autocomplete="off" value=""></label>
+      <label class="field">PIN<input id="pin-input" type="password" inputmode="numeric" maxlength="12" required="" autocomplete="off"></label>
+      <div id="pin-error" class="form-error" role="alert"></div>
+      <div class="dialog-actions"><button type="button" class="button ghost" data-close="pin-dialog">Cancel</button><button type="submit" class="button primary">Confirm</button></div>
+    </form>
+  </dialog>
+<dialog id="import-dialog" aria-labelledby="import-title">
+    <form id="import-form" method="dialog">
+      <h2 id="import-title">Import records (CSV)</h2>
+      <p class="muted">One UTF-8 file with a <code>record_type</code> column (transaction, invoice or bill). Every row is validated before anything is written; a single bad row rejects the whole file. Free text is screened and quarantined as data.</p>
+      <input id="csv-file" type="file" accept=".csv,text/csv" required="">
+      <label class="check"><input id="replace-demo" type="checkbox"> Replace this business's synthetic demo records</label>
+      <div id="import-error" class="form-error" role="alert"></div>
+      <div class="dialog-actions"><button type="button" class="button ghost" data-action="sample-csv">Download example</button><button type="button" class="button ghost" data-close="import-dialog">Cancel</button><button type="submit" class="button primary">Validate and import</button></div>
+    </form>
+  </dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>
