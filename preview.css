@@ -1,0 +1,24 @@
+/* Keep the original app layout and distinguish the offline demonstration. */
+.workspace-prototype {
+  color: var(--ink-2);
+  font-size: .82rem;
+  font-weight: 650;
+}
+
+.landing .reveal-up,
+.landing .reveal-up.in {
+  opacity: 1;
+  translate: none;
+}
+
+.landing .auth-form :disabled {
+  cursor: default;
+}
+
+.landing .auth-form fieldset[disabled] {
+  min-width: 0;
+}
+
+#view a[data-preview-export] {
+  cursor: pointer;
+}
